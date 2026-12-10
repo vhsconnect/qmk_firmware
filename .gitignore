@@ -41,9 +41,6 @@ quantum/version.h
 /keyboards/**/keymaps/*/info.json
 /keyboards/**/keymaps/*/keyboard.json
 
-# Old-style QMK Makefiles
-/keyboards/**/Makefile
-
 # kbfirmware....
 /keyboards/**/kb.h
 /keyboards/**/kb.c
